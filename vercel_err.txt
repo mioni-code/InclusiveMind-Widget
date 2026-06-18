@@ -1,0 +1,5 @@
+Vercel CLI 54.14.0 (Node.js 20.13.1)
+> No existing credentials found. Starting login flow...
+> 
+  Visit https://vercel.com/oauth/device?user_code=RJMR-FNGB
+
